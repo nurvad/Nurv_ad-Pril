@@ -148,7 +148,7 @@ def send_telegram(token: str, chat_id: str, text: str, timeout: int = 20) -> Non
 def main() -> int:
     load_env()
     token = os.environ.get("TELEGRAM_BOT_TOKEN")
-    chat_id = os.environ.get("TELEGRAM_CHAT_ID", "@Nurv_ad-Pril")
+    chat_id = os.environ.get("TELEGRAM_CHAT_ID", "nurvadpril")
     repo = os.environ.get("GITHUB_REPO", "nurvad/fuel-log-apk")
     # В Actions состояние лежит рядом со скриптом; при локальном запуске можно переопределить.
     state_default = HERE / "state.json"
