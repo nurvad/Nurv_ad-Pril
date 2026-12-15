@@ -26,7 +26,7 @@ jobs:
       - name: Check releases and post to Telegram
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ vars.TELEGRAM_CHAT_ID || '@Nurv_ad-Pril' }}
+          TELEGRAM_CHAT_ID: ${{ vars.TELEGRAM_CHAT_ID || 'nurvadpril' }}
           GITHUB_REPO: ${{ vars.GITHUB_REPO || 'nurvad/fuel-log-apk' }}
         run: python3 relay.py
 
